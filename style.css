@@ -1,0 +1,33 @@
+body {
+    font-family: initial;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+h1 {
+    background-color: darkcyan;
+    color: antiquewhite;
+    padding: 10px;
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    background-color: cornflowerblue;
+    color: darkslateblue;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: azure;
+}
+
+.units {
+    display: none;
+    padding: 15px;
+    background-color: rgba(43, 211, 226, 0.671);
+    width: 80%;
+    border-radius: 6px;
+    margin: auto;
+}
